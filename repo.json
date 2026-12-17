@@ -1,0 +1,30 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "net.teslahost.media.native",
+      "title": "NickFlix",
+      "iconUri": "https://raw.githubusercontent.com/nickhodges40/nickflix-lg/main/icon.png",
+      "manifest": {
+        "id": "net.teslahost.media.native",
+        "title": "NickFlix",
+        "iconUri": "https://raw.githubusercontent.com/nickhodges40/nickflix-lg/main/icon.png",
+        "version": "0.4.20",
+        "type": "native",
+        "vendor": "NickFlix",
+        "sourceUrl": "https://github.com/nickhodges40/nickflix-lg",
+        "appDescription": "Browse and stream your NickFlix library. A NickFlix account is required.",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/nickhodges40/nickflix-lg/releases/download/v0.4.20/net.teslahost.media.native_0.4.20_arm.ipk",
+        "ipkHash": {
+          "sha256": "ce952e7ea81754cca33021541632f44f4286b88c245986d7183e47da7923fb41"
+        }
+      }
+    }
+  ]
+}
